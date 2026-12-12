@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- 去掉多余的 skills/ 层，各 Skill 目录直接位于仓库根目录。
+- 同步安装、测试与打包路径；运行文件、版本和发布包内容不变。
+
 ## sku-verifier 0.2.1 — 2026-12-12
 
 - 将自包含客户端、测试和打包脚本迁入 fengclient/skills。

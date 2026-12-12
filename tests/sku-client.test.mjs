@@ -6,7 +6,7 @@ import { mkdtemp, writeFile, readFile, stat, chmod, symlink } from 'node:fs/prom
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 
-const client = resolve('skills/sku-verifier/scripts/client.mjs');
+const client = resolve('sku-verifier/scripts/client.mjs');
 const target = { brand: '测试品牌', productName: '茉莉花茶', netQuantity: { value: 500, unit: 'ml' }, officialDomains: [] };
 const proof = Buffer.from(JSON.stringify({ protocol: { payment_proof: 'buyer-proof', trade_no: 'trade-one' }, method: { client_session: 'private-buyer-session' } })).toString('base64');
 

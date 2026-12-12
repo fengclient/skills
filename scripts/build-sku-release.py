@@ -16,7 +16,7 @@ FILES = (
 
 
 def build(root, output):
-    skill = root / 'skills/sku-verifier'
+    skill = root / 'sku-verifier'
     if skill.is_symlink() or any(path.is_symlink() for path in skill.rglob('*')):
         raise ValueError('Skill releases must not contain symbolic links.')
     version = (skill / 'VERSION').read_text(encoding='utf-8').strip()

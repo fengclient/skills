@@ -20,8 +20,8 @@ class SkuReleaseTests(unittest.TestCase):
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
-        self.skill = self.root / 'skills/sku-verifier'
-        shutil.copytree(ROOT / 'skills/sku-verifier', self.skill)
+        self.skill = self.root / 'sku-verifier'
+        shutil.copytree(ROOT / 'sku-verifier', self.skill)
         (self.skill / 'VERSION').write_text('0.1.0\n')
         self.output = self.root / 'dist'
 
