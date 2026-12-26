@@ -4,7 +4,16 @@
 
 | Skill | 用途 | 服务费用 | 状态 |
 | --- | --- | --- | --- |
+| [interview-driven-writing](interview-driven-writing/SKILL.md) | 访谈式写作。每次问一个问题，把作者的判断、场景和原话写回稿件 | 无额外服务费 | 实验性 |
 | [sku-verifier](sku-verifier/SKILL.md) | 预包装食品与饮料的精确 SKU 和事实核验，返回带来源的报告 | ¥0.99／核验任务 | 实验性，真实付款后的交付与履约回执仍待确认 |
+
+## 安装 Interview-Driven Writing
+
+将整个 `interview-driven-writing/` 目录复制到 Agent 的技能目录。可以带着初稿开始，也可以只给一个选题。
+
+> 用 $interview-driven-writing 访谈我。我想写一篇关于团队引入 AI 后，周会发生了什么变化的文章。先问我一个问题。
+
+默认最多问三次，材料足够就出稿。说“原话保留”可以指定措辞，说“收稿”可以随时结束访谈。
 
 ## 安装 SKU Verifier
 
@@ -22,6 +31,12 @@
 
 ```text
 skills/
+├── interview-driven-writing/
+│   ├── SKILL.md
+│   ├── VERSION
+│   ├── LICENSE
+│   ├── agents/
+│   └── assets/
 ├── sku-verifier/
 │   ├── SKILL.md
 │   ├── VERSION
