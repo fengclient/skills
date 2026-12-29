@@ -4,7 +4,7 @@
 
 | Skill | 用途 | 服务费用 | 状态 |
 | --- | --- | --- | --- |
-| [interview-driven-writing](interview-driven-writing/SKILL.md) | 访谈式写作。每次问一个问题，把作者的判断、场景和原话写回稿件 | 无额外服务费 | 实验性 |
+| [interview-driven-writing](interview-driven-writing/SKILL.md) | 访谈式写作，支持轻改、深访和完整创作，内置叙事选择与审校 | 无额外服务费 | 实验性 |
 | [sku-verifier](sku-verifier/SKILL.md) | 预包装食品与饮料的精确 SKU 和事实核验，返回带来源的报告 | ¥0.99／核验任务 | 实验性，真实付款后的交付与履约回执仍待确认 |
 
 ## 安装 Interview-Driven Writing
@@ -13,7 +13,15 @@
 
 > 用 $interview-driven-writing 访谈我。我想写一篇关于团队引入 AI 后，周会发生了什么变化的文章。先问我一个问题。
 
-默认最多问三次，材料足够就出稿。说“原话保留”可以指定措辞，说“收稿”可以随时结束访谈。
+根据写作意图自动选择模式，也可以直接指定。访谈每次只问一个问题。
+
+- **Quick Edit** 保留原稿结构，默认最多三问，材料足够即可改稿。
+- **Deep Interview** 通过 Grill Me 检验立场、反例和边界，不设固定轮数，可以只讨论观点。
+- **Full Creation** 从素材开始，经过访谈、叙事选择、成文和审校。默认比较两到三种叙事方案，也可以授权直接写稿。
+
+内置[15 种叙事方法](interview-driven-writing/references/narrative.md)，无需安装其他 Skill。Learning by Creating 默认结合材料解释关键取舍，要求效率优先时省略教学。
+
+说“原话保留”可以指定措辞，说“收稿”可以随时结束访谈。
 
 ## 安装 SKU Verifier
 
@@ -36,6 +44,7 @@ skills/
 │   ├── VERSION
 │   ├── LICENSE
 │   ├── agents/
+│   ├── references/narrative.md
 │   └── assets/
 ├── sku-verifier/
 │   ├── SKILL.md

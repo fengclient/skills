@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 更新 `interview-driven-writing` 至 0.2.0，区分轻改、深访和完整创作，增加 15 种叙事方法、创作教学与作者真实性审校。
+
 - 新增 `interview-driven-writing` 0.1.0，支持从选题或初稿开始逐轮访谈，保留作者原话与论证。
 
 - 去掉多余的 skills/ 层，各 Skill 目录直接位于仓库根目录。
